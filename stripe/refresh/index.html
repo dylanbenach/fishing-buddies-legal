@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fishing Buds — Returning to the app…</title>
+  <!-- Stripe Connect account-link refresh_url. Stripe loads this when an account
+       link expires or is revisited; it bounces back into the app, which then
+       requests a fresh link. https is required by Stripe, so we redirect via the
+       app's custom scheme here. -->
+  <script>window.location.replace('fishingbuddies://stripe-refresh');</script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #1a1a2e; background: #f8f9fa; line-height: 1.7;
+      display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+    .card { text-align: center; padding: 40px 28px; max-width: 360px; }
+    h1 { color: #0d2137; font-size: 22px; margin-bottom: 12px; }
+    p { color: #4a5a6a; font-size: 15px; }
+    a { color: #0d6e6e; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Let's pick up where you left off</h1>
+    <p>Returning you to Fishing Buddies…</p>
+    <p>If the app didn't reopen, <a href="fishingbuddies://stripe-refresh">tap here</a> or switch back to it manually.</p>
+  </div>
+</body>
+</html>
