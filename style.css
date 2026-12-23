@@ -1,0 +1,32 @@
+/* Shared by privacy, terms and support. Matches getfishingbuds.com (fishing-buddies/website/styles.css). */
+:root {
+  --bluewater: #1440e6; --mahi: #d9f21b; --shallows: #bfe9f5; --ink: #081a4b;
+  --display: 'Anybody', 'Arial Black', sans-serif;
+  --gutter: clamp(20px, 5vw, 72px);
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font: 400 1.125rem/1.55 'Hanken Grotesk', system-ui, sans-serif; color: var(--ink); background: #fff; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+header { padding: 18px var(--gutter) 0; background: var(--bluewater); color: #fff; }
+.brand { display: inline-block; padding-block: 10px; font: 800 1.25rem/1 var(--display); font-stretch: 120%; letter-spacing: -0.01em; text-decoration: none; }
+h1 { margin-top: clamp(28px, 6vw, 72px); font: 800 clamp(2.375rem, 5.3vw, 4.5rem)/1.04 var(--display); font-stretch: 120%; letter-spacing: -0.02em; text-wrap: balance; }
+.effective { margin-top: 16px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 28px; margin-top: clamp(28px, 4vw, 48px); padding-bottom: 14px; }
+nav a { padding-block: 10px; font-weight: 500; text-decoration: none; border-bottom: 4px solid transparent; }
+nav a:hover { border-color: #fff; }
+nav a[aria-current] { font-weight: 700; border-color: #fff; }
+
+main { max-width: calc(44rem + 2 * var(--gutter)); padding: clamp(40px, 6vw, 80px) var(--gutter) clamp(64px, 8vw, 112px); }
+h2 { margin: 2.25rem 0 0.5rem; font-size: 1.5rem; line-height: 1.25; font-weight: 700; }
+main > :first-child { margin-top: 0; }
+p, ul { margin-bottom: 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.5rem; }
+.contact { margin-top: 2.5rem; padding: 24px; background: var(--shallows); border-radius: 12px; }
+.contact p { margin: 0; }
+.contact a { font-weight: 700; overflow-wrap: anywhere; }
+footer { padding: 32px var(--gutter) 40px; background: var(--ink); color: #fff; font-size: 1rem; }
+@media (max-width: 480px) { nav { gap: 0 18px; font-size: 1rem; } }
